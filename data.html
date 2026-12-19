@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stored Data</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>User Registration and Login Module Test Suite</h1>
+
+  <div class="box wide">
+    <h2>Stored Data</h2>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th><th>Submitted By</th><th>Name</th>
+            <th>Phone</th><th>Department</th><th>Message</th><th>Time</th>
+          </tr>
+        </thead>
+        <tbody id="dataBody"></tbody>
+      </table>
+    </div>
+
+    <p id="emptyMsg" class="message"></p>
+    <a href="form.html"><button>Add Another Entry</button></a>
+    <p class="link"><a href="#" onclick="logout()">Logout</a></p>
+  </div>
+
+  <script src="app.js"></script>
+  <script>
+    checkLogin();
+    showData();
+  </script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>User Registration and Login Module Test Suite</h1>
+
+  <div class="box">
+    <h2>Create Account</h2>
+
+    <label for="regUser">Username</label>
+    <input type="text" id="regUser">
+
+    <label for="regEmail">Email</label>
+    <input type="text" id="regEmail">
+
+    <label for="regPass">Password</label>
+    <input type="password" id="regPass">
+
+    <button onclick="registerUser()">Register</button>
+    <p id="regMsg" class="message"></p>
+
+    <p class="link">Already have an account? <a href="login.html">Login</a></p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
